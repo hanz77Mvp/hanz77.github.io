@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>untuk fira 💗</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        .halaman1 {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #b8e1ff, #ffffff, #ffd6e8);
+        }
+        h1 {
+            color: #c968a0;
+            margin-bottom: 50px;
+            text-transform: lowercase;
+        }
+        .tombol {
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background-color: #ff88bb;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px 12px #ff88bb77;
+            text-transform: lowercase;
+        }
+        .halaman2, .halaman3 {
+            width: 100%;
+            min-height: 100vh;
+            display: none;
+            position: relative;
+            padding: 60px 20px;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1518882605630-8e66793512f6?auto=format&fit=crop&w=1920&q=90') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .pesan {
+            position: relative;
+            z-index: 10;
+            max-width: 550px;
+            margin: 0 auto;
+            color: #000000;
+            line-height: 1.8;
+            font-size: 17px;
+            background-color: rgba(255,255,255,0.65);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-transform: lowercase;
+        }
+        .layar-terakhir {
+            width: 100%;
+            min-height: 100vh;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 20px;
+            background: url('https://images.unsplash.com/photo-1518882605630-8e66793512f6?auto=format&fit=crop&w=1920&q=90') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .teks-akhir {
+            position: relative;
+            z-index: 10;
+            font-size: 72px;
+            font-weight: 800;
+            color: #ff3366;
+            text-shadow: 3px 3px 8px rgba(0,0,0,0.35);
+            text-transform: lowercase;
+        }
+        .love-warna-warni {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 28px;
+            animation: naikLove 3.5s ease-out forwards;
+            pointer-events: none;
+            z-index: 1;
+        }
+        @keyframes naikLove {
+            0% {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateX(calc(-50% + var(--geser))) translateY(-110vh) scale(1.4);
+            }
+        }
+        .hati {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 30px;
+            color: #ff77bb;
+            animation: naik 4s ease-out forwards;
+            pointer-events: none;
+            z-index: 1;
+        }
+        @keyframes naik {
+            0% {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateX(calc(-50% + var(--geser))) translateY(-110vh) scale(1.3);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="halaman1" id="satu">
+        <h1>selamat datang tuan putri 💗</h1>
+        <button class="tombol" onclick="bukaHalamanDua()">klik di sini</button>
+    </div>
+
+    <div class="halaman2" id="dua">
+        <div class="pesan">
+            <h2>hai fira 🫂</h2>
+            <br>
+            aku nggak tau gimana cara ngomong ini dengan kata‑kata yang sempurna.
+            cuma aku mau kamu tau, dari sekian banyak orang yang pernah aku temui,
+            cuma kamu yang selalu bikin hatiku pengen bertahan.
+            <br><br>
+            aku masih inget semua momen kita, tawa juga pertengkaran yang pernah kita lalui.
+            aku mau berusaha jadi orang yang lebih baik buat kamu, yang selalu ada,
+            yang mau dengerin semua cerita kamu, dan nggak akan pernah ninggalin kamu sendirian.
+            <br><br>
+            nggak ada janji yang terlalu muluk‑muluk, cuma aku mau terus berjuang bareng kamu.
+            semoga kita bisa sampai ke tujuan yang kita impikan dari dulu ya sayang 💖
+            <br><br>
+            <button class="tombol" onclick="bukaHalamanTiga()">lanjut baca 💌</button>
+        </div>
+    </div>
+
+    <div class="halaman3" id="tiga">
+        <div class="pesan">
+            <h2>pertanyaan buat kamu fira 💗</h2>
+            <br>
+            setelah semua yang kita lalui selama ini aku mau nanya dong ke kamu
+            <br><br>
+            1. apakah masih ada perasaan mu buat ku
+            <br>
+            2. apakah masih ada aku di dalem hatimu
+            <br>
+            3. apakah aku masih ada kesempatan buat balik lagi ke kamu
+            <br><br>
+            jawab jujur aja kalo emang masih bilang jujur masih .kalo ngga bilang aja jujur ngga .
+            jangan biarin aku berharap terlalu berlebihan ke kamu .
+            aku ga maksa buat balik sekarang tapi aku cuma mau tau yg sebenernya biar ahirnya aku tau bakal sakit atau senang
+            <br><br>
+            aku tunggu jawaban dari dalem hati mu yg paling jujur
+            <br><br>
+            — mas han77 —
+            <br><br>
+            <button class="tombol" onclick="bukaHalamanEmpat()">lihat layar terakhir 💖</button>
+        </div>
+    </div>
+
+    <div class="layar-terakhir" id="empat">
+        <div class="teks-akhir">
+            i love you fira
+        </div>
+    </div>
+
+    <script>
+        function bukaHalamanDua(){
+            document.getElementById("satu").style.display = "none";
+            document.getElementById("dua").style.display = "block";
+            setInterval(tambahHati, 180);
+        }
+        function bukaHalamanTiga(){
+            document.getElementById("dua").style.display = "none";
+            document.getElementById("tiga").style.display = "block";
+        }
+        function bukaHalamanEmpat(){
+            document.getElementById("tiga").style.display = "none";
+            document.getElementById("empat").style.display = "flex";
+            setInterval(tambahLoveWarnaWarni, 100);
+        }
+        function tambahHati(){
+            const hatiBaru = document.createElement("div");
+            hatiBaru.classList.add("hati");
+            hatiBaru.innerText = "💗";
+            hatiBaru.style.setProperty('--geser', (Math.random() * 300 - 150)+"px");
+            document.body.appendChild(hatiBaru);
+            setTimeout(()=>{ hatiBaru.remove(); },4000);
+        }
+        function tambahLoveWarnaWarni(){
+            const loveBaru = document.createElement("div");
+            loveBaru.classList.add("love-warna-warni");
+
+            const daftarLove = ["💗", "💖", "💘", "❤️", "🧡", "💛", "💚", "💙", "💜", "🤍", "💕", "💞", "🌹", "🌸", "🌺", "💐"];
+            loveBaru.innerText = daftarLove[Math.floor(Math.random() * daftarLove.length)];
+
+            loveBaru.style.setProperty('--geser', (Math.random() * 400 - 200)+"px");
+            document.body.appendChild(loveBaru);
+            setTimeout(()=>{ loveBaru.remove(); },3500);
+        }
+    </script>
+</body>
+</html>
